@@ -63,3 +63,11 @@ I am a software engineer interested in building end-to-end platforms that combin
 - Object Storage (MinIO / S3)
 
 - Large-scale data processing
+
+
+## Contact Me
+
+- Email: chunyuj@outlook.com
+
+I am currently seeking Software Engineering opportunities in Full-Stack, Backend, or Visualization/Graphics.  
+Feel free to reach out if you think my background could be a good fit.
